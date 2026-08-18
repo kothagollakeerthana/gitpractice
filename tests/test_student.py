@@ -11,4 +11,5 @@ def test_student_details():
 
     assert student.get_details() == (
         "Name: Keerthana, Age: 23, Course: Python"
+        "Name: jhansi, Age: 23, Course: Python"
     )
